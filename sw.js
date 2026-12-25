@@ -1,4 +1,5 @@
-const CACHE_NAME = 'radar-cache-v1';
+// Designed by touahria abderzak
+const CACHE_NAME = 'radar-cache-v2';
 const APP_SHELL = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', (event) => {
@@ -27,6 +28,22 @@ self.addEventListener('fetch', (event) => {
         .then((res) => {
           const clone = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          return res;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
+  // الصفحة: الشبكة أولاً حتى تظهر التحديثات
+  if (event.request.mode === 'navigate') {
+    event.respondWith(
+      fetch(event.request)
+        .then((res) => {
+          if (res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          }
           return res;
         })
         .catch(() => caches.match(event.request))

@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<!-- Designed by touahria abderzak -->
+<meta name="author" content="touahria abderzak">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>رادار · اكتشاف فرص التشطيبات الداخلية — الإمارات</title>
@@ -418,6 +420,7 @@ input[type=range]{
   .detail-backdrop.show{ opacity:1; pointer-events:auto; }
 }
 </style>
+<style>.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.88) saturate(.55)}</style>
 </head>
 <body>
 <div class="blueprint"></div>
@@ -740,8 +743,8 @@ function fmtAED(n){
 /* ============ الخريطة ============ */
 const map = L.map('map', {zoomControl:false}).setView([25.05,54.85], 8);
 L.control.zoom({position:'bottomleft'}).addTo(map);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-  attribution:'&copy; OpenStreetMap &copy; CARTO', subdomains:'abcd', maxZoom:19
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution:'&copy; OpenStreetMap', maxZoom:19, referrerPolicy:'strict-origin-when-cross-origin'
 }).addTo(map);
 
 let markers = {};
