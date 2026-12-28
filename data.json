@@ -1869,8 +1869,42 @@
       "units": 190,
       "valueAED": null,
       "source": "Aldar Properties — الإعلانات الرسمية"
+    },
+    {
+      "id": 111,
+      "name": "Solis at Dubai Creek Harbour",
+      "developer": "Emaar Properties",
+      "type": "apartment",
+      "segment": "فاخر",
+      "emirate": "dubai",
+      "area": "خور دبي",
+      "lat": 25.205,
+      "lng": 55.358,
+      "handover": "2028-Q4",
+      "priceFrom": 1700000,
+      "devClass": "major",
+      "units": 250,
+      "valueAED": null,
+      "source": "Emaar Properties — الإعلانات الرسمية"
+    },
+    {
+      "id": 112,
+      "name": "Yas Riva Phase 2",
+      "developer": "Aldar Properties",
+      "type": "villa",
+      "segment": "فاخر",
+      "emirate": "abudhabi",
+      "area": "جزيرة ياس",
+      "lat": 24.514,
+      "lng": 54.593,
+      "handover": "2028-Q3",
+      "priceFrom": 4800000,
+      "devClass": "major",
+      "units": 180,
+      "valueAED": null,
+      "source": "Aldar Properties — الإعلانات الرسمية"
     }
   ],
-  "generated_at": "2026-12-27T17:49:50.915Z",
+  "generated_at": "2026-12-28T04:56:34.782Z",
   "source_note": "محدّث تلقائيًا عبر GitHub Actions + بحث DuckDuckGo حي + Gemini (gemini-3.6-flash)."
 }
