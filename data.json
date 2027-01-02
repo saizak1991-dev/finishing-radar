@@ -1903,8 +1903,42 @@
       "units": 180,
       "valueAED": null,
       "source": "Aldar Properties — الإعلانات الرسمية"
+    },
+    {
+      "id": 113,
+      "name": "Altus at Dubai Creek Harbour",
+      "developer": "Emaar Properties",
+      "type": "apartment",
+      "segment": "فاخر",
+      "emirate": "dubai",
+      "area": "خور دبي",
+      "lat": 25.2031,
+      "lng": 55.3542,
+      "handover": "2028-Q3",
+      "priceFrom": 1600000,
+      "devClass": "major",
+      "units": 210,
+      "valueAED": null,
+      "source": "Emaar Properties — الإعلانات الرسمية"
+    },
+    {
+      "id": 114,
+      "name": "Ruba 2 at The Valley",
+      "developer": "Emaar Properties",
+      "type": "villa",
+      "segment": "متوسط-فاخر",
+      "emirate": "dubai",
+      "area": "ذا فالي",
+      "lat": 25.015,
+      "lng": 55.456,
+      "handover": "2028-Q4",
+      "priceFrom": 2200000,
+      "devClass": "major",
+      "units": 310,
+      "valueAED": null,
+      "source": "Emaar Properties — الإعلانات الرسمية"
     }
   ],
-  "generated_at": "2027-01-02T04:58:37.331Z",
+  "generated_at": "2027-01-02T17:56:06.863Z",
   "source_note": "محدّث تلقائيًا عبر GitHub Actions + بحث DuckDuckGo حي + Gemini (gemini-3.6-flash)."
 }
